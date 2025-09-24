@@ -21,6 +21,7 @@ class MainActivity : AppCompatActivity() {
         binding.bottomNavigationView.setOnItemSelectedListener { menuItem ->
             when (menuItem.itemId) {
                 R.id.home -> replaceFragment(Home())
+                R.id.redbull -> replaceFragment(Redbull())
                 else -> {
                 }
             }
