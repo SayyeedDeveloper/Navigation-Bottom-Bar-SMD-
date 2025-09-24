@@ -4,4 +4,7 @@
     <item android:title="McLaren"
         android:id="@+id/home"
         android:icon="@drawable/mclaren_speedmark" />
+    <item android:title="RedBull"
+        android:id="@+id/redbull"
+        android:icon="@drawable/redbull_logo_svgrepo_com" />
 </menu>
