@@ -22,6 +22,7 @@ class MainActivity : AppCompatActivity() {
             when (menuItem.itemId) {
                 R.id.home -> replaceFragment(Home())
                 R.id.redbull -> replaceFragment(Redbull())
+                R.id.Mercedes -> replaceFragment(Mercedes())
                 else -> {
                 }
             }
