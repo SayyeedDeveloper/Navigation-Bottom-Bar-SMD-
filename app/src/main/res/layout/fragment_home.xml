@@ -12,6 +12,7 @@
         android:layout_height="wrap_content"
         android:text="McLaren Page"
         android:textSize="26dp"
+        android:textColor="@color/white"
         android:layout_gravity="center"/>
 
 </FrameLayout>
