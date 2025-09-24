@@ -7,4 +7,7 @@
     <item android:title="RedBull"
         android:id="@+id/redbull"
         android:icon="@drawable/redbull_logo_svgrepo_com" />
+    <item android:title="Mercedes"
+        android:id="@+id/Mercedes"
+        android:icon="@drawable/mercedes_benz_9_logo_svgrepo_com" />
 </menu>
